@@ -1,0 +1,6 @@
+backend/target/
+frontend/dist/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
